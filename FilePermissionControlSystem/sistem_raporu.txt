@@ -1,0 +1,24 @@
+﻿DOSYA İZİN KONTROL SİSTEMİ - SİSTEM RAPORU
+Rapor zamanı: 18.05.2026 11:30:39
+
+ÖZET
+Toplam kullanıcı: 5
+Toplam sanal dosya: 5
+Toplam erişim denemesi: 0
+Reddedilen erişim: 0
+Kritik olay: 0
+Kilitli kullanıcı: 1
+
+KULLANICILAR
+- admin (Yönetici) | Başarısız deneme: 0
+- aslihan (Kullanıcı) | Başarısız deneme: 0
+- mehmet (Kullanıcı) [KİLİTLİ] | Başarısız deneme: 5
+- misafir (Misafir) | Başarısız deneme: 0
+- denetci (Denetçi) | Başarısız deneme: 0
+
+DOSYALAR
+- C:\Public\genel_notlar.txt | Sahip: admin | Tür: Metin | Boyut: 24 KB | Hassas: Hayır | Sistem: Hayır
+- C:\Admin\yonetici_ozel.txt | Sahip: admin | Tür: Gizli Metin | Boyut: 12 KB | Hassas: Evet | Sistem: Hayır
+- C:\Users\aslihan\Documents\ogrenci_raporu.doc | Sahip: aslihan | Tür: Doküman | Boyut: 480 KB | Hassas: Hayır | Sistem: Hayır
+- C:\Security\guvenlik_tarayici.exe | Sahip: admin | Tür: Uygulama | Boyut: 2048 KB | Hassas: Evet | Sistem: Evet
+- C:\Security\logs\audit_log.sys | Sahip: admin | Tür: Sistem Logu | Boyut: 1350 KB | Hassas: Evet | Sistem: Evet

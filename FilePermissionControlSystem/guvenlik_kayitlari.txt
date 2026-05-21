@@ -1,0 +1,4 @@
+﻿DOSYA İZİN KONTROL SİSTEMİ - GÜVENLİK KAYITLARI
+Dışa aktarma zamanı: 18.05.2026 11:30:39
+
+[18.05.2026 11:30:38] BİLGİ | sistem (Servis) | Log Temizleme | - | TAMAMLANDI | Güvenlik kayıtları temizlendi.
